@@ -5,13 +5,12 @@
 [![CI](https://github.com/moonetix/offerwall-laravel/actions/workflows/ci.yml/badge.svg)](https://github.com/moonetix/offerwall-laravel/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-docs.moonetix.com-004ABB)](https://docs.moonetix.com/postbacks)
-[![Get keys](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-offerwall-laravel)
 [![Laravel 13](https://img.shields.io/badge/laravel-13-FF2D20)](https://moonetix.com/academy/integrations/offerwall-php-laravel)
 [![PHP 8.3+](https://img.shields.io/badge/php-8.3%2B-777BB4)](https://moonetix.com/integrations/website)
 
 A small, complete Laravel app with the [Moonetix](https://moonetix.com) offerwall. The Earn page signs the offerwall link on the server for the signed-in user. The postback route verifies the hash, credits each `transaction_id` once, and takes back only what it credited. Moonetix is an affiliate network: your users earn your own currency by completing offers, and you earn per completed offer.
 
-> **Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-laravel**
+> To run it you need your Moonetix App ID and keys: see [Get started](#get-started).
 
 ## What you get
 
@@ -175,7 +174,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 
 ## Get started
 
-**Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-laravel**
+Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-laravel
 
 Every publisher application is reviewed by hand. Once you are approved, add your website as an app, set your currency name and rate, and paste the keys into `.env`.
 
