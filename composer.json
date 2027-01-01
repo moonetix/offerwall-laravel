@@ -13,7 +13,7 @@
     "require-dev": {
         "fakerphp/faker": "1.24.1",
         "mockery/mockery": "1.6.15",
-        "nunomaduro/collision": "8.9.6",
+        "nunomaduro/collision": "8.10.0",
         "phpunit/phpunit": "13.4.8"
     },
     "autoload": {
